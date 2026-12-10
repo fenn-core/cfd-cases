@@ -1,0 +1,100 @@
+
+Time = 4293
+
+smoothSolver:  Solving for Ux, Initial residual = 0.000703048, Final residual = 4.53078e-06, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00101821, Final residual = 6.62477e-06, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.000845875, Final residual = 5.77333e-06, No Iterations 2
+GAMG:  Solving for p, Initial residual = 0.00628527, Final residual = 0.000163493, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000991859, Final residual = 2.29277e-05, No Iterations 2
+time step continuity errors : sum local = 0.000361153, global = 1.53821e-05, cumulative = -0.0333914
+smoothSolver:  Solving for omega, Initial residual = 0.000204388, Final residual = 1.04641e-06, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.000845576, Final residual = 5.66922e-06, No Iterations 2
+ExecutionTime = 784.77 s  ClockTime = 786 s
+
+Time = 4294
+
+smoothSolver:  Solving for Ux, Initial residual = 0.000703353, Final residual = 4.53277e-06, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00101896, Final residual = 6.62793e-06, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.000846072, Final residual = 5.77542e-06, No Iterations 2
+GAMG:  Solving for p, Initial residual = 0.00629396, Final residual = 0.000164154, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000992535, Final residual = 2.30949e-05, No Iterations 2
+time step continuity errors : sum local = 0.000363784, global = 1.62471e-05, cumulative = -0.0333751
+smoothSolver:  Solving for omega, Initial residual = 0.000204455, Final residual = 1.04636e-06, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.000845885, Final residual = 5.66954e-06, No Iterations 2
+ExecutionTime = 785.15 s  ClockTime = 787 s
+
+Time = 4295
+
+smoothSolver:  Solving for Ux, Initial residual = 0.00070365, Final residual = 4.53468e-06, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00101971, Final residual = 6.63113e-06, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.000846269, Final residual = 5.77767e-06, No Iterations 2
+GAMG:  Solving for p, Initial residual = 0.00629983, Final residual = 0.00016486, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000991941, Final residual = 2.32e-05, No Iterations 2
+time step continuity errors : sum local = 0.00036543, global = 1.6346e-05, cumulative = -0.0333588
+smoothSolver:  Solving for omega, Initial residual = 0.000204553, Final residual = 1.04637e-06, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.000846196, Final residual = 5.66992e-06, No Iterations 2
+ExecutionTime = 785.54 s  ClockTime = 787 s
+
+Time = 4296
+
+smoothSolver:  Solving for Ux, Initial residual = 0.000703944, Final residual = 4.53663e-06, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00102049, Final residual = 6.63449e-06, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.000846466, Final residual = 5.77987e-06, No Iterations 2
+GAMG:  Solving for p, Initial residual = 0.00630803, Final residual = 0.000165796, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000992409, Final residual = 2.34491e-05, No Iterations 2
+time step continuity errors : sum local = 0.000369343, global = 1.65819e-05, cumulative = -0.0333422
+smoothSolver:  Solving for omega, Initial residual = 0.000204644, Final residual = 1.04633e-06, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.000846508, Final residual = 5.67035e-06, No Iterations 2
+ExecutionTime = 785.93 s  ClockTime = 787 s
+
+Time = 4297
+
+smoothSolver:  Solving for Ux, Initial residual = 0.000704231, Final residual = 4.53858e-06, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.0010213, Final residual = 6.63792e-06, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.000846668, Final residual = 5.7819e-06, No Iterations 2
+GAMG:  Solving for p, Initial residual = 0.00631841, Final residual = 0.00016673, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000993522, Final residual = 2.38443e-05, No Iterations 2
+time step continuity errors : sum local = 0.000375561, global = 1.69037e-05, cumulative = -0.0333253
+smoothSolver:  Solving for omega, Initial residual = 0.000204708, Final residual = 1.04632e-06, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.000846856, Final residual = 5.67098e-06, No Iterations 2
+ExecutionTime = 786.33 s  ClockTime = 788 s
+
+Time = 4298
+
+smoothSolver:  Solving for Ux, Initial residual = 0.000704524, Final residual = 4.54048e-06, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00102211, Final residual = 6.64136e-06, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.000846868, Final residual = 5.78389e-06, No Iterations 2
+GAMG:  Solving for p, Initial residual = 0.00632277, Final residual = 0.000167124, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.00099414, Final residual = 2.40517e-05, No Iterations 2
+time step continuity errors : sum local = 0.000378819, global = 1.72328e-05, cumulative = -0.0333081
+smoothSolver:  Solving for omega, Initial residual = 0.000204768, Final residual = 1.04632e-06, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.000847213, Final residual = 5.67175e-06, No Iterations 2
+ExecutionTime = 786.72 s  ClockTime = 788 s
+
+Time = 4299
+
+smoothSolver:  Solving for Ux, Initial residual = 0.000704822, Final residual = 4.5424e-06, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00102292, Final residual = 6.64493e-06, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.000847075, Final residual = 5.78589e-06, No Iterations 2
+GAMG:  Solving for p, Initial residual = 0.00631663, Final residual = 0.000166833, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000994155, Final residual = 2.39106e-05, No Iterations 2
+time step continuity errors : sum local = 0.00037659, global = 1.74894e-05, cumulative = -0.0332906
+smoothSolver:  Solving for omega, Initial residual = 0.000204853, Final residual = 1.04634e-06, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.000847593, Final residual = 5.67268e-06, No Iterations 2
+ExecutionTime = 787.11 s  ClockTime = 789 s
+
+Time = 4300
+
+smoothSolver:  Solving for Ux, Initial residual = 0.000705117, Final residual = 4.54433e-06, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.00102372, Final residual = 6.64854e-06, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.000847298, Final residual = 5.78781e-06, No Iterations 2
+GAMG:  Solving for p, Initial residual = 0.00631109, Final residual = 0.000166129, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.000993996, Final residual = 2.36548e-05, No Iterations 2
+time step continuity errors : sum local = 0.000372551, global = 1.75102e-05, cumulative = -0.0332731
+smoothSolver:  Solving for omega, Initial residual = 0.000204938, Final residual = 1.04638e-06, No Iterations 2
+smoothSolver:  Solving for k, Initial residual = 0.000847963, Final residual = 5.67377e-06, No Iterations 2
+ExecutionTime = 787.61 s  ClockTime = 789 s
+
+End
+
+Finalising parallel run

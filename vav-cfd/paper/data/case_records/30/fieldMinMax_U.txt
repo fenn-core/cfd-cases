@@ -1,0 +1,40 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2512                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _87ed40d2-20251219 OPENFOAM=2512 version=2512
+Arch   : "LSB;label=32;scalar=64"
+Exec   : postProcess -func fieldMinMax(U) -latestTime
+Date   : Aug 15 2026
+Time   : 00:09:07
+Host   : fedora
+PID    : 139138
+I/O    : uncollated
+Case   : /home/pusana/OpenFOAM/vav-cfd/cases/vav_30
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 4300
+
+Time = 4300
+
+Reading fields:
+    volVectorField: U
+
+Executing functionObjects
+fieldMinMax fieldMinMax(U) write:
+    min(mag(U)) = 0 in cell 96 at location (0.786438 -0.0582788 -0.00667539)
+    max(mag(U)) = 9.78896 in cell 1356140 at location (0.891153 -0.0324752 0.0546575)
+
+
+End
+

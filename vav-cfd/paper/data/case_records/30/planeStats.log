@@ -1,0 +1,169 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2512                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _87ed40d2-20251219 OPENFOAM=2512 version=2512
+Arch   : "LSB;label=32;scalar=64"
+Exec   : postProcess -fields (U Ux) -latestTime
+Date   : Aug 15 2026
+Time   : 08:47:50
+Host   : fedora
+PID    : 398176
+I/O    : uncollated
+Case   : /home/pusana/OpenFOAM/vav-cfd/cases/vav_30
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 4300
+
+surfaceFieldValue station_0p5D_areaAverage:
+    operation     = areaAverage
+    sampled surface: sampledCuttingPlane: station_0p5D_areaAverage : plane:(1 0 0) (0.9 0 0) offsets:(0)
+
+
+surfaceFieldValue station_0p5D_CoV:
+    operation     = CoV
+    sampled surface: sampledCuttingPlane: station_0p5D_CoV : plane:(1 0 0) (0.9 0 0) offsets:(0)
+
+
+surfaceFieldValue station_1D_areaAverage:
+    operation     = areaAverage
+    sampled surface: sampledCuttingPlane: station_1D_areaAverage : plane:(1 0 0) (1 0 0) offsets:(0)
+
+
+surfaceFieldValue station_1D_CoV:
+    operation     = CoV
+    sampled surface: sampledCuttingPlane: station_1D_CoV : plane:(1 0 0) (1 0 0) offsets:(0)
+
+
+surfaceFieldValue station_2D_areaAverage:
+    operation     = areaAverage
+    sampled surface: sampledCuttingPlane: station_2D_areaAverage : plane:(1 0 0) (1.2 0 0) offsets:(0)
+
+
+surfaceFieldValue station_2D_CoV:
+    operation     = CoV
+    sampled surface: sampledCuttingPlane: station_2D_CoV : plane:(1 0 0) (1.2 0 0) offsets:(0)
+
+
+surfaceFieldValue station_3D_areaAverage:
+    operation     = areaAverage
+    sampled surface: sampledCuttingPlane: station_3D_areaAverage : plane:(1 0 0) (1.4 0 0) offsets:(0)
+
+
+surfaceFieldValue station_3D_CoV:
+    operation     = CoV
+    sampled surface: sampledCuttingPlane: station_3D_CoV : plane:(1 0 0) (1.4 0 0) offsets:(0)
+
+
+surfaceFieldValue station_4D_areaAverage:
+    operation     = areaAverage
+    sampled surface: sampledCuttingPlane: station_4D_areaAverage : plane:(1 0 0) (1.6 0 0) offsets:(0)
+
+
+surfaceFieldValue station_4D_CoV:
+    operation     = CoV
+    sampled surface: sampledCuttingPlane: station_4D_CoV : plane:(1 0 0) (1.6 0 0) offsets:(0)
+
+
+surfaceFieldValue station_5D_areaAverage:
+    operation     = areaAverage
+    sampled surface: sampledCuttingPlane: station_5D_areaAverage : plane:(1 0 0) (1.8 0 0) offsets:(0)
+
+
+surfaceFieldValue station_5D_CoV:
+    operation     = CoV
+    sampled surface: sampledCuttingPlane: station_5D_CoV : plane:(1 0 0) (1.8 0 0) offsets:(0)
+
+
+Time = 4300
+
+Reading fields:
+    volScalarField: Ux
+    volVectorField: U
+
+Executing functionObjects
+surfaceFieldValue station_0p5D_areaAverage write:
+    total faces   = 9812
+    total area    = 0.0314062
+
+    areaAverage(plane_0p5D) of Ux = 3.9904
+
+surfaceFieldValue station_0p5D_CoV write:
+    total faces   = 9812
+    total area    = 0.0314062
+
+    CoV(plane_0p5D) of Ux = 0.994174
+
+surfaceFieldValue station_1D_areaAverage write:
+    total faces   = 6323
+    total area    = 0.0314061
+
+    areaAverage(plane_1D) of Ux = 3.99417
+
+surfaceFieldValue station_1D_CoV write:
+    total faces   = 6323
+    total area    = 0.0314061
+
+    CoV(plane_1D) of Ux = 0.605574
+
+surfaceFieldValue station_2D_areaAverage write:
+    total faces   = 4775
+    total area    = 0.0314026
+
+    areaAverage(plane_2D) of Ux = 3.9933
+
+surfaceFieldValue station_2D_CoV write:
+    total faces   = 4775
+    total area    = 0.0314026
+
+    CoV(plane_2D) of Ux = 0.288136
+
+surfaceFieldValue station_3D_areaAverage write:
+    total faces   = 4609
+    total area    = 0.0314018
+
+    areaAverage(plane_3D) of Ux = 3.99288
+
+surfaceFieldValue station_3D_CoV write:
+    total faces   = 4609
+    total area    = 0.0314018
+
+    CoV(plane_3D) of Ux = 0.174895
+
+surfaceFieldValue station_4D_areaAverage write:
+    total faces   = 4652
+    total area    = 0.031402
+
+    areaAverage(plane_4D) of Ux = 3.99274
+
+surfaceFieldValue station_4D_CoV write:
+    total faces   = 4652
+    total area    = 0.031402
+
+    CoV(plane_4D) of Ux = 0.123902
+
+surfaceFieldValue station_5D_areaAverage write:
+    total faces   = 3375
+    total area    = 0.0313934
+
+    areaAverage(plane_5D) of Ux = 3.99361
+
+surfaceFieldValue station_5D_CoV write:
+    total faces   = 3375
+    total area    = 0.0313934
+
+    CoV(plane_5D) of Ux = 0.0658039
+
+
+End
+
